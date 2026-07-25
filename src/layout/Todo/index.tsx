@@ -24,7 +24,6 @@ const TodoItem = ({todo, onCheckTodo, onDeleteTodo, onUpdateTodo}: TodoProps)=> 
     }
 
     const onPressDelete = () => {
-        // onDeleteTodo(todo.id)
         setIsDeleteModalOpen(true)
     }
 
@@ -48,7 +47,8 @@ const TodoItem = ({todo, onCheckTodo, onDeleteTodo, onUpdateTodo}: TodoProps)=> 
                     onCheck={onPressCheck}
                     checked={todo.isCompleted}/>
                 <StyledText style={{
-                    textDecorationLine: todo.isCompleted ? 'line-through' : 'none'
+                    textDecorationLine: todo.isCompleted ? 'line-through' : 'none',
+                    fontSize: 20
                 }}>{todo.title}</StyledText>
             </View>
 
@@ -88,7 +88,7 @@ const styles = StyleSheet.create({
         backgroundColor: COLORS.SECONDARY_BG_COLOR
     },
     wrapp: {
-        gap: 5,
+        gap: 15,
         flexDirection: 'row',
         alignItems: 'center',
     }

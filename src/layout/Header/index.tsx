@@ -14,12 +14,12 @@ export default function Header({completedTodos, totalTodos}: HeaderProps) {
     return (
         <View style={styles.container}>
             <View style={styles.mainContent}>
-                <StyledText variant={'title'}>Todo app</StyledText>
-                <StyledText variant={'subTitle'}>{formatedDate}</StyledText>
+                <StyledText variant={'title'}>Список задач</StyledText>
+                <StyledText variant={'heading'}>{formatedDate}</StyledText>
             </View>
 
             <View style={styles.counter}>
-                <StyledText>Completed: {completedTodos} / {totalTodos}</StyledText>
+                <StyledText variant={'subTitle'}>Выполнено: {completedTodos} / {totalTodos}</StyledText>
             </View>
 
         </View>

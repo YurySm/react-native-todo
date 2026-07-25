@@ -13,18 +13,18 @@ const DeleteTodoModal = ({isOpen, onClose, onDelete}: DeleteTodoModalProps) => {
     return (
         <StyledModal isOpen={isOpen} onClose={onClose}>
             <View style={styles.content}>
-                <StyledText variant={'heading'}>Delete todo</StyledText>
+                <StyledText variant={'heading'}>Удалить задачу</StyledText>
                 <StyledText variant="subTitle">
-                    Are you sure you want to delete this todo?
+                    Вы действительно хотите удалить задачу?
                 </StyledText>
                 <View style={styles.btnsContainer}>
                     <StyledButton
                         variant={'secondary'}
-                        label={'Cancel'}
+                        label={'Отмена'}
                         onPress={onClose}/>
 
                     <StyledButton
-                        label={'Delete'}
+                        label={'Удалить'}
                         variant={'danger'}
                         onPress={onDelete}
                     />

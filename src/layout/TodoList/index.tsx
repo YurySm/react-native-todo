@@ -13,7 +13,7 @@ interface TodoListProps {
 const TodoList = ({todos, onCheckTodo, onDeleteTodo, onUpdateTodo}: TodoListProps)=> {
     return (
         <View>
-            <FlatList
+            <FlatList<Todo>
                 data={todos}
                 keyExtractor={(todo) => todo.id.toString()}
                 renderItem={({item}) => (
@@ -28,25 +28,5 @@ const TodoList = ({todos, onCheckTodo, onDeleteTodo, onUpdateTodo}: TodoListProp
         </View>
     );
 }
-
-
-// const styles = StyleSheet.create({
-//     container: {
-//         flex: 1,
-//         paddingTop: 65,
-//         paddingBottom: 20,
-//         paddingHorizontal: 20,
-//         backgroundColor: COLORS.SECONDARY_BG_COLOR
-//     },
-//     mainContent: {
-//         alignItems: 'center',
-//         gap: 5
-//     },
-//     counter: {
-//         marginTop: 20,
-//         alignItems: 'center',
-//     },
-// })
-
 
 export default TodoList

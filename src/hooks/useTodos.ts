@@ -6,14 +6,9 @@ import {STORAGE_KEY} from "@/constants/storage";
 const defaultTodos: Todo[] = [
     {
         id: 1,
-        title: 'Create todo app React Native',
+        title: 'Пример выполненной задачи',
         isCompleted: true,
     },
-    {
-        id: 2,
-        title: 'Test todo',
-        isCompleted: false,
-    }
 ]
 
 const useTodos = () => {

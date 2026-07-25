@@ -22,7 +22,7 @@ const TodoCreator = ({onAddTodo}: TodoCreatorProps)=> {
     return (
         <View style={styles.container}>
             <StyledTextInput
-                placeholder={'Add a task...'}
+                placeholder={'Введите задачу...'}
                 value={text}
                 onChangeText={setText}
                 style={{flex: 1}}

@@ -30,7 +30,7 @@ const StyledButton = ({label, icon, size = 'default', variant, disabled, style, 
                 !!label && <StyledText variant={size === 'large' ? "heading" : 'small'}>{label}</StyledText>
             }
             {
-                !!icon && <Ionicons name={icon} size={12} color={COLORS.PRIMARY_TEXT} />
+                !!icon && <Ionicons name={icon} size={22} color={COLORS.PRIMARY_TEXT} />
             }
 
         </TouchableOpacity>
