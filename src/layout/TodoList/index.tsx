@@ -1,4 +1,4 @@
-import {FlatList, View} from "react-native";
+import {FlatList, ScrollView, View} from "react-native";
 import {Todo} from "@/types/todo";
 import TodoItem from "@/layout/Todo";
 import {useState} from "react";
@@ -12,8 +12,9 @@ interface TodoListProps {
 
 const TodoList = ({todos, onCheckTodo, onDeleteTodo, onUpdateTodo}: TodoListProps)=> {
     return (
-        <View>
+        <View style={{flex: 1}}>
             <FlatList<Todo>
+                showsVerticalScrollIndicator={false}
                 data={todos}
                 keyExtractor={(todo) => todo.id.toString()}
                 renderItem={({item}) => (
