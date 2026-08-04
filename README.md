@@ -7,7 +7,7 @@
 * ✅ Отметки о выполнении
 * 🗑️ Удаления задач
 * 📳 Вибрации при удалении для тактильной обратной связи
-* 💾 Автоматического сохранения задач в память устройства ([`AsyncStorage`](https://docs.expo.dev/develop/development-builds/introduction/](https://github.com/react-native-async-storage/async-storage))  
+* 💾 Автоматического сохранения задач в память устройства [`AsyncStorage`](https://docs.expo.dev/develop/development-builds/introduction/](https://github.com/react-native-async-storage/async-storage)
 
 Все изменения сохраняются локально, поэтому список задач остается доступным после перезапуска приложения.
 
