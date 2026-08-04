@@ -1,3 +1,17 @@
+# React Native Todo
+
+Простое Todo-приложение на **React Native** с поддержкой:
+
+* ➕ Добавления задач
+* ✏️ Редактирования задач
+* ✅ Отметки о выполнении
+* 🗑️ Удаления задач
+* 📳 Вибрации при удалении для тактильной обратной связи
+* 💾 Автоматического сохранения задач в память устройства ([`AsyncStorage`](https://docs.expo.dev/develop/development-builds/introduction/](https://github.com/react-native-async-storage/async-storage))  
+
+Все изменения сохраняются локально, поэтому список задач остается доступным после перезапуска приложения.
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
